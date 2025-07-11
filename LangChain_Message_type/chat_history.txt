@@ -1,0 +1,9 @@
+# chat_history.txt
+
+# This file stores the chat history for the LangChain Message Type project.
+# Each entry consists of a timestamp, sender, and message.
+
+User: Hello, how are you?
+Assistant: I'm good, thank you! How can I assist you today?
+User: Can you help me with LangChain message types?
+Assistant: Of course! What would you like to know about LangChain message types?
