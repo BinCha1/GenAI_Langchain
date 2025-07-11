@@ -1,0 +1,26 @@
+# LangChain core
+LangChain
+LangChain-Core
+
+#OpenAI Integration
+LangChain-OpenAI
+OpenAI
+
+##Anthropic Integration
+LangChain-Anthropic
+
+##Google Gemini (paLm) Integration
+LangChain-google-genai
+google-generativeai
+
+##HuggingFace Integration
+LangChain-HuggingFace
+transformers
+huggingface-hub
+
+## Environment Variables management
+python-dotenv
+
+## machine learning utils
+scikit-learn
+numpy
