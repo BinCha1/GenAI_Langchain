@@ -1,0 +1,27 @@
+Output Parsers in LangChain
+It help convert raw llm response into strctured format like  json, csv, pydantic models and more.
+They ensure consistency, validation and ease of use in applications.
+
+
+
+Four main types of output parsers in LangChain:
+1. JSON Output Parser: Converts LLM responses into JSON format.
+2. Pydantic Output Parser: Validates and converts LLM responses into Pydantic models.
+3.string Output Parser: Parses LLM responses into strings.
+3. structured Output Parser: Converts LLM responses into structured formats like JSON schema or custom structures.
+
+
+## disadvantage of each output parser(in simple concept):
+1. JSON Output Parser: It does not enforce a schema, which can lead to inconsistent outputs.
+2. Pydantic Output Parser: It requires a predefined schema, which can be limiting and may not accommodate all possible outputs.
+3. String Output Parser: It lacks structure, making it difficult to extract specific information.
+4. Structured Output Parser: It can be complex to set up and may require additional effort to define the structure.
+
+
+## Important Note:
+1.string -> when we want the output in string format.
+2.json -> when we want the output in json format, but it does not enforce a schema.
+3.structured -> when we want the output in a specific structured format like structured JSON schema, but it does not support validation like pydantic.
+4.pydantic -> when we want the output in a specific structured format with validation, but it requires a predefined schema.
+
+
